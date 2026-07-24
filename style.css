@@ -1,0 +1,404 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+body{
+
+    background:#f4f6f9;
+    color:#333;
+
+}
+
+
+/* Header */
+
+header{
+
+    background:#007bff;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+
+}
+
+
+.logo h2{
+
+    font-size:26px;
+
+}
+
+
+nav ul{
+
+    list-style:none;
+    display:flex;
+    gap:20px;
+
+}
+
+
+nav ul li a{
+
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+
+}
+
+
+nav ul li a:hover,
+.active{
+
+    color:#ffd700;
+
+}
+
+
+
+/* Hero Section */
+
+.hero{
+
+    height:500px;
+    background:linear-gradient(
+        rgba(0,0,0,.5),
+        rgba(0,0,0,.5)
+    ),
+    url("images/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+}
+
+
+.hero-content h1{
+
+    font-size:45px;
+    margin-bottom:20px;
+
+}
+
+
+.hero-content p{
+
+    font-size:20px;
+    margin-bottom:30px;
+
+}
+
+
+
+/* Buttons */
+
+.btn{
+
+    display:inline-block;
+    background:#007bff;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+
+}
+
+
+.btn:hover{
+
+    background:#0056b3;
+
+}
+
+
+button{
+
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:17px;
+
+}
+
+
+button:hover{
+
+    background:#0056b3;
+
+}
+
+
+
+/* Features */
+
+.features{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+
+}
+
+
+.card{
+
+    background:white;
+    width:300px;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+.card h3{
+
+    color:#007bff;
+    margin-bottom:15px;
+
+}
+
+
+
+/* About */
+
+.about{
+
+    text-align:center;
+    padding:50px;
+    background:white;
+
+}
+
+
+.about h2{
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Courses */
+
+.courses{
+
+    padding:50px;
+    text-align:center;
+
+}
+
+
+.courses h1{
+
+    margin-bottom:40px;
+    font-size:35px;
+
+}
+
+
+.course-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+
+}
+
+
+.course-card{
+
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+.course-card h2{
+
+    color:#007bff;
+    margin-bottom:15px;
+
+}
+
+
+.course-card h3{
+
+    margin:20px;
+
+}
+
+
+
+/* Forms */
+
+.form-section{
+
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+
+}
+
+
+.form-container{
+
+    background:white;
+    width:400px;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+
+.form-container h1{
+
+    text-align:center;
+    margin-bottom:15px;
+
+}
+
+
+.form-container p{
+
+    text-align:center;
+    margin-bottom:25px;
+
+}
+
+
+form{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+
+label{
+
+    margin-bottom:7px;
+    font-weight:bold;
+
+}
+
+
+input,
+select,
+textarea{
+
+    padding:12px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:16px;
+
+}
+
+
+textarea{
+
+    resize:none;
+    height:100px;
+
+}
+
+
+.bottom-text{
+
+    margin-top:20px;
+
+}
+
+
+.bottom-text a{
+
+    color:#007bff;
+    text-decoration:none;
+
+}
+
+
+
+/* Footer */
+
+footer{
+
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+
+    header{
+
+        flex-direction:column;
+        gap:20px;
+
+    }
+
+
+    nav ul{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+
+    .features{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+
+    .hero-content h1{
+
+        font-size:30px;
+
+    }
+
+
+    .form-container{
+
+        width:100%;
+
+    }
+
+}
